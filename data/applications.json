@@ -1,6 +1,6 @@
 {
   "_about": "Short-term applications + events. Synced from the Applications & Events Tracker. status: to-review | interested | applying | submitted | going | accepted | rejected | missed | not-for-me. date: YYYY-MM-DD or null.",
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "items": [
     {
       "id": "study-corps-nyc-2027",
@@ -570,6 +570,24 @@
       "topics": [
         "TX10",
         "TX15"
+      ],
+      "projects": []
+    },
+    {
+      "id": "onassis-onx-fellowship",
+      "name": "Onassis ONX Fellowship",
+      "type": "application",
+      "date": "2027-02-01",
+      "dateLabel": "Review date (for Mar 1 start)",
+      "status": "interested",
+      "where": "ONX Studio, 390 Broadway, NYC",
+      "money": "No stipend; 24/7 studio, production resources, mentorship",
+      "link": "https://www.onx.studio/apply",
+      "source": "onx.studio/apply",
+      "notes": "Rolling application, reviewed twice a year: Feb 1 (starts Mar 1) and Jul 1 (starts Sep 1). For experienced practitioners in emerging time-based media (AI, XR, spatial, games) with a record of public work.",
+      "topics": [
+        "TX10",
+        "TX03"
       ],
       "projects": []
     }

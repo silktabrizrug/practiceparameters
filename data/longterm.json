@@ -103,6 +103,18 @@
       "topics": [],
       "steps": [false, false, false, false, false],
       "notes": "One semester (~4 months) at the Hans Arnhold Center, Berlin. $5,000/month + airfare, housing, partial board. US citizens / permanent residents. Open application is for scholars and writers (PhD or published book); visual artists come in through a separate nomination-based competition. Apply via SlideRoom: 1,500–1,750-word proposal, CV, 2 writing samples, 3 referees."
+    },
+    {
+      "id": "onassis-onx",
+      "school": "ONASSIS ONX",
+      "program": "ONX FELLOWSHIP (NYC)",
+      "deadline": "2027-02-01",
+      "opens": null,
+      "deadlineNote": "review for Mar 1 start · next review Jul 1 (Sep 1 start)",
+      "link": "https://www.onx.studio/apply",
+      "topics": ["TX10", "TX03"],
+      "steps": [false, false, false, false, false],
+      "notes": "Studio membership at 390 Broadway: 24/7 access, production resources, creative + technical consultation, mentorship, community. No stipend. For experienced practitioners in emerging time-based media (AI, XR, spatial computing, gaming) with a record of public work; individuals or small teams."
     }
   ]
 }
